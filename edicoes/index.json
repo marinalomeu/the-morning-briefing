@@ -1,0 +1,180 @@
+{
+"atualizado": "2026-12-23T20:59+00:00",
+"edicoes": [
+{
+"id": "tech-001",
+"no": 1,
+"col": "Tech & Business",
+"head": "IA entra na era da eficiência, dos agentes supervisionados e do planejamento autônomo",
+"sum": "Claude 5.6, GPT-Ada, avaliação METR, SAP–Pigment, custos de IA na McKinsey, Devin no iOS e startups de IA local. Tool Radar, Opportunity Radar e Strategic Takeaway.",
+"date": "2026-12-23",
+"tags": [
+"Tech & Business",
+"Tecnologia",
+"Negócios",
+"Inteligência Artificial",
+"Startups",
+"Venture Capital",
+"SaaS",
+"Software",
+"Cibersegurança",
+"Semicondutores",
+"Inovação",
+"Geopolítica",
+"Estados Unidos",
+"Europa",
+"Ásia",
+"Mundo"
+]
+},
+{
+"id": "sports-001",
+"no": 1,
+"col": "Sports & Performance",
+"head": "HYROX europeu, ciclismo de inverno e calendário brasileiro de endurance",
+"sum": "Resultados esportivos recentes, calendário de corrida e triathlon, ciência do treinamento e radar de métricas de performance.",
+"date": "2026-12-23",
+"tags": [
+"Sports & Performance",
+"Esportes",
+"Treinamento",
+"Corrida",
+"Ciclismo",
+"Triathlon",
+"HYROX",
+"Recuperação",
+"Brasil",
+"Europa",
+"Mundo"
+]
+},
+{
+"id": "science-001",
+"no": 1,
+"col": "Science & Future",
+"head": "Voyager 1 volta a transmitir dados científicos; avanços em RNA e florestas tropicais",
+"sum": "Missões espaciais, pesquisa pré-clínica de RNA, regeneração ecológica e tecnologia de observação solar.",
+"date": "2026-12-23",
+"tags": [
+"Science & Future",
+"Ciência",
+"Espaço",
+"Biotecnologia",
+"Tecnologia",
+"Inovação",
+"Estados Unidos",
+"Europa",
+"Mundo"
+]
+},
+{
+"id": "mind-001",
+"no": 1,
+"col": "Mind & Society",
+"head": "Conexões sociais no Natal: por que subestimamos os pequenos gestos",
+"sum": "Psicologia das relações, emoções ambivalentes nas festas, decisões coletivas, IA e empatia e filosofia da amizade.",
+"date": "2026-12-23",
+"tags": [
+"Mind & Society",
+"Psicologia",
+"Filosofia",
+"Comportamento",
+"Sociedade",
+"Tecnologia",
+"Estados Unidos",
+"Europa",
+"Mundo"
+]
+},
+{
+"id": "finance-003",
+"no": 3,
+"col": "Finance & Economics",
+"head": "Inflação no radar: petróleo dispara e restrições a chips pressionam Wall Street",
+"sum": "Ibovespa e Nasdaq recuam; petróleo sobe com tensões no Oriente Médio. IPCA-15 e PCE são os destaques de hoje. Europa avança apesar da pressão sobre tecnologia.",
+"date": "2026-12-23",
+"tags": [
+"Inflação",
+"Juros",
+"Política",
+"Geopolítica",
+"Investimentos",
+"Imobiliário",
+"Negócios",
+"Tecnologia",
+"Sociedade",
+"Finance & Business",
+"Brasil",
+"Estados Unidos",
+"Europa",
+"Ásia",
+"Mundo"
+]
+},
+{
+"id": "culture-001",
+"no": 1,
+"col": "Culture & Entertainment",
+"head": "O legado de Clint Eastwood e uma semana de estreias de Natal",
+"sum": "Cinema, streaming, música, repertório literário e uma agenda cultural capixaba para as festas.",
+"date": "2026-12-23",
+"tags": [
+"Culture & Entertainment",
+"Cinema e séries",
+"Música",
+"Literatura",
+"Arte e cultura",
+"Brasil",
+"Estados Unidos",
+"Europa",
+"Mundo"
+]
+},
+{
+"id": "finance-002",
+"no": 2,
+"col": "Finance & Economics",
+"head": "Ibovespa avança e Treasuries superam 5%",
+"sum": "Alta das bolsas, juros americanos, reforma tributária, comércio europeu e financiamento imobiliário.",
+"date": "2026-12-22",
+"tags": [
+"Inflação",
+"Juros",
+"Política",
+"Geopolítica",
+"Investimentos",
+"Imobiliário",
+"Negócios",
+"Finance & Business",
+"Brasil",
+"Estados Unidos",
+"Europa",
+"Ásia",
+"Mundo"
+]
+},
+{
+"id": "finance-001",
+"no": 1,
+"col": "Finance & Economics",
+"head": "Inflação persistente e juros elevados no radar",
+"sum": "Focus, juros americanos, petróleo, China, orçamento e mercado imobiliário internacional.",
+"date": "2026-12-21",
+"tags": [
+"Inflação",
+"Juros",
+"Política",
+"Geopolítica",
+"Investimentos",
+"Imobiliário",
+"Negócios",
+"Finance & Business",
+"Brasil",
+"Estados Unidos",
+"Europa",
+"Ásia",
+"Mundo"
+]
+}
+]
+}
