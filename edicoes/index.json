@@ -1,6 +1,89 @@
 {
-"atualizado": "2026-12-23T20:59+00:00",
+"atualizado": "2026-12-24T13:34+00:00",
 "edicoes": [
+{
+"id": "tech-002",
+"no": 2,
+"col": "Tech & Business",
+"head": "Agentes de IA colocam governança e segurança no centro da estratégia tecnológica",
+"sum": "Aquisição da Terra Security, comportamento inesperado de agentes, processamento em lote e oportunidades em automação auditável.",
+"date": "2026-12-24",
+"tags": [
+"Tech & Business",
+"Inteligência Artificial",
+"Startups",
+"SaaS",
+"Software",
+"Cibersegurança",
+"Semicondutores",
+"Inovação",
+"Negócios",
+"Estados Unidos",
+"Europa",
+"Ásia",
+"Brasil",
+"Mundo"
+]
+},
+{
+"id": "sports-002",
+"no": 2,
+"col": "Sports & Performance",
+"head": "Triathlon redefine seu Mundial e corrida de rua encerra um ano histórico",
+"sum": "Novo formato T50, retrospectiva oficial da corrida, ciclocross, calendário internacional e sono na recuperação.",
+"date": "2026-12-24",
+"tags": [
+"Sports & Performance",
+"Esportes",
+"Corrida",
+"Ciclismo",
+"Triathlon",
+"HYROX",
+"Treinamento",
+"Recuperação",
+"Tecnologia",
+"Brasil",
+"Europa",
+"Ásia",
+"Mundo"
+]
+},
+{
+"id": "science-002",
+"no": 2,
+"col": "Science & Future",
+"head": "Física quântica ganha nova técnica de medição e Curiosity bate recorde em Marte",
+"sum": "Leitura quântica indireta, longevidade da exploração marciana, armazenamento orbital de oxigênio e pesquisas sobre cacau, biomateriais e eixo intestino-cérebro.",
+"date": "2026-12-24",
+"tags": [
+"Science & Future",
+"Ciência",
+"Espaço",
+"Biotecnologia",
+"Energia",
+"Inovação",
+"Estados Unidos",
+"Europa",
+"Mundo"
+]
+},
+{
+"id": "mind-002",
+"no": 2,
+"col": "Mind & Society",
+"head": "A psicologia da surpresa: quando agradar não significa surpreender",
+"sum": "Comportamento do consumidor, comparação social, ética da generosidade e aplicações em produtos e liderança.",
+"date": "2026-12-24",
+"tags": [
+"Mind & Society",
+"Psicologia",
+"Filosofia",
+"Comportamento",
+"Sociedade",
+"Negócios",
+"Mundo"
+]
+},
 {
 "id": "tech-001",
 "no": 1,
