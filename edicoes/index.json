@@ -1,6 +1,48 @@
 {
-"atualizado": "2026-12-24T13:34+00:00",
+"atualizado": "2026-12-25T13:34+00:00",
 "edicoes": [
+{
+"id": "tech-003",
+"no": 3,
+"col": "Tech & Business",
+"head": "Privacidade, chips e agentes empresariais redefinem os limites da inovação",
+"sum": "Decisão judicial contra óculos da Meta, novos controles de chips, agentes da Baidu, financiamento indiano e segurança de pagamentos; ferramentas e oportunidades em testes e operações resilientes.",
+"date": "2026-12-25",
+"tags": [
+"Tech & Business",
+"Inteligência Artificial",
+"Semicondutores",
+"Cibersegurança",
+"Software",
+"SaaS",
+"Startups",
+"Negócios",
+"Geopolítica",
+"Estados Unidos",
+"Europa",
+"Ásia",
+"Mundo"
+]
+},
+{
+"id": "culture-002",
+"no": 2,
+"col": "Culture & Entertainment",
+"head": "Hogwarts retorna às telas e a música africana movimenta o Natal",
+"sum": "Estreia mundial de Harry Potter, festivais em Lagos, concertos natalinos, exposições e curadoria cultural para 25 a 27 de dezembro.",
+"date": "2026-12-25",
+"tags": [
+"Culture & Entertainment",
+"Cinema e séries",
+"Música",
+"Literatura",
+"Arte e cultura",
+"Brasil",
+"Estados Unidos",
+"Europa",
+"Mundo"
+]
+},
 {
 "id": "tech-002",
 "no": 2,
